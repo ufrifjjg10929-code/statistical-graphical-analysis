@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 金鑰與本機設定
+.env
+.env.*
+*.key
+*.pem
+.streamlit/secrets.toml
+.claude/
+CLAUDE.local.md
+
+# 自己的資料不要上傳；只允許已確認的模擬資料
+*.csv
+*.xls
+*.xlsx
+*.parquet
+!sample_data/simulated_process_data.csv
+!sample_data/simulated_process_data.xlsx
+!sample_data/simulated_process_data_big5.csv
+!sample_data/simulated_effects_demo.csv
+!sample_data/messy_sales_demo.xlsx
+!tests/fixtures/legacy.xls
+
+# 自己儲存的專案檔（可能含路徑與結果摘要）
+*.sga.json
+*.minijmp.json
+!projects/範例_膜厚迴歸.sga.json
+
+*.log
+.DS_Store
+Thumbs.db

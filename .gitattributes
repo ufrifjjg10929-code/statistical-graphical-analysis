@@ -1,0 +1,7 @@
+# 範例專案用 SHA-256 核對 CSV，Git 不可改動換行
+*.csv -text
+*.xls binary
+*.xlsx binary
+*.png binary
+*.pdf binary
+*.bat text eol=crlf
